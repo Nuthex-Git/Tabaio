@@ -1,0 +1,146 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.section2 {
+    padding: 0px 0;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.section {
+    padding: 0px 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+#home {
+    /*imagem de fundo no home*/
+    background: url("../img/tentativa\ 4.jpg") center center no-repeat;
+    background-size:100% 80vh;
+    
+}
+
+#home h1 {
+    font-size: 4rem;
+}
+
+#home p {
+    font-size: 1.5rem;
+}
+
+.scroll-btn {
+    margin-top: 30px;
+}
+
+footer {
+    background-color:   #8E2626; ;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+
+nav.scrolled {
+    background-color: #8E2626 !important;
+}
+
+.logo {
+  background-color: #fff; 
+  border-radius: 10px;    
+  padding: 5px;    
+         margin-top: 50px;
+         position: center;
+}
+
+/* botão */
+.btn-primary {
+  background-color: #A12D2D; 
+  border-color: #A12D2D;
+  color: #fff;
+}
+
+
+.botao1 {
+  position: relative;
+  top: -85px; 
+
+}
+.cima {
+  background-color: #8E2626; 
+
+
+}
+.logo2 {
+
+  background-color: #fff;
+  border-radius: 10px;
+
+ 
+  width: 50px;   
+  height: auto;   
+ 
+}
+.btn-success {
+background-color: #8E2626; 
+  border-color: #8E2626;
+}
+.text-center2{
+ margin-bottom: 100px;
+ margin-top: 100px;
+
+
+}
+.cards2 {
+margin-top: 30px;
+  margin-bottom: 50px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.fale2 {
+  margin-top: 60px;
+margin-right: 40px;
+
+}
+
+.btn-primary,
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: #8E2626 !important; 
+  border-color: #8E2626 !important;
+ 
+}
+
+.btn-success {
+  background-color: #A12D2D !important; /* vermelho da logo */
+  border-color: #A12D2D !important;
+
+  transition: background-color 0.3s ease;
+}
+
+.btn-success:hover {
+  background-color: #8E2626 !important; /* vermelho mais escuro no hover */
+  border-color: #8E2626 !important;
+
+}
+.carouselExampleControls {
+ 
+    width: 25% 25%;
+}
+.galeria {
+  
+    margin-bottom: 50px;
+    align-items: center;
+}
+footer {
+  width: 100%;
+  position: relative; /* ou fixed se quiser grudado no fim da tela */
+  left
+
+}
